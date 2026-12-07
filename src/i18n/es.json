@@ -1,0 +1,246 @@
+{
+  "topbar": {
+    "fontSize": "Tamaño de letra:",
+    "theme": "Combinación de colores:",
+    "language": "Idioma:"
+  },
+  "fonts": {
+    "pequeno": "Pequeño",
+    "medio": "Medio",
+    "normal": "Normal",
+    "grande": "Grande",
+    "extragrande": "Extra grande"
+  },
+  "themes": { "titanio": "Titanio", "oceano": "Océano", "noche": "Noche" },
+  "nav": {
+    "home": "Inicio",
+    "catalog": "Catálogo",
+    "gallery": "Galería",
+    "about": "Nosotros",
+    "location": "Ubicación",
+    "quote": "Cotizar",
+    "news": "Novedades",
+    "faq": "Preguntas",
+    "contact": "Contacto"
+  },
+  "home": {
+    "tag": "BERLIN STORE",
+    "title": "Tecnología original, con garantía real",
+    "subtitle": "Tienda autorizada de Apple: iPhone, iPad, Mac, Apple Watch y todo en tecnología.",
+    "cta": "Ver catálogo",
+    "categoriesTitle": "Lo mejor en tecnología",
+    "categoriesText": "Descubre nuestras categorías principales."
+  },
+  "categories": {
+    "apple": { "title": "Ecosistema Apple", "text": "iPhone, iPad, Mac, Apple Watch y accesorios originales." },
+    "tech": { "title": "Tecnología", "text": "Todo lo que necesitas en tecnología para tu día a día: consolas, parlantes, audífonos y más." }
+  },
+  "branches": {
+    "title": "Nuestra ubicación",
+    "phone": "Teléfono",
+    "whatsapp": "Escríbenos por WhatsApp",
+    "directions": "Cómo llegar"
+  },
+  "location": {
+    "title": "Ubicación",
+    "subtitle": "Visítanos en Casa Berlin, Potosí."
+  },
+  "about": {
+    "title": "Sobre nosotros",
+    "p1": "Berlin Store es una tienda autorizada de Apple: productos originales y garantía real.",
+    "p2": "Con la apertura de Casa Berlin, ahora tienes un espacio grande con todo el ecosistema Apple y tecnología. Además encontrarás Casa Berlin Baby Kits y Delicias Berlin, nuestra tienda de helados y batidos."
+  },
+  "catalog": {
+    "title": "Catálogo",
+    "subtitle": "Productos originales con garantía real.",
+    "search": "Buscar producto...",
+    "all": "Todos",
+    "sortBy": "Ordenar por:",
+    "sortDefault": "Destacados",
+    "sortAsc": "Precio: menor a mayor",
+    "sortDesc": "Precio: mayor a menor",
+    "noResults": "No se encontraron productos.",
+    "results": "productos",
+    "specs": "Características",
+    "ask": "Consultar por WhatsApp",
+    "more": "Ver más"
+  },
+  "banner": {
+    "s1": {
+      "title": "Ecosistema Apple",
+      "text": "iPhone, iPad, Mac, Apple Watch y accesorios originales.",
+      "cta": "Ver catálogo"
+    },
+    "s2": {
+      "title": "Tecnología para tu día a día",
+      "text": "PlayStation 5, parlantes y audífonos JBL, Sony, Beats y más.",
+      "cta": "Ver catálogo"
+    },
+    "s3": {
+      "title": "Casa Berlin",
+      "text": "Tienda autorizada de Apple: productos originales y garantía real.",
+      "cta": "Visítanos"
+    },
+    "prev": "Anterior",
+    "next": "Siguiente"
+  },
+  "groups": {
+    "iphone": "iPhone",
+    "ipad": "iPad",
+    "mac": "Mac",
+    "airpods": "AirPods y EarPods",
+    "watch": "Apple Watch",
+    "accesorios": "Accesorios",
+    "hogar": "HomePod",
+    "audifonos": "Audífonos",
+    "parlantes": "Parlantes",
+    "consolas": "Consolas"
+  },
+  "gallery": {
+  "title": "Galería",
+  "subtitle": "Conoce nuestra tienda y nuestros productos.",
+  "all": "Todas",
+  "features": "Características",
+  "close": "Cerrar",
+  "prev": "Anterior",
+  "next": "Siguiente",
+  "categories": {
+    "store": "Tienda",
+    "apple": "Apple",
+    "tech": "Tecnología",
+    "casa": "Casa Berlin"
+  },
+  "items": {
+    "facade": {
+      "title": "Fachada de Casa Berlin",
+      "desc": "Nuestra tienda con letrero luminoso, fácil de reconocer desde la calle.",
+      "features": ["Tienda autorizada de Apple", "Letrero luminoso", "Tecnología, hogar y baby kids"]
+    },
+    "interior": {
+      "title": "Interior de la tienda",
+      "desc": "Espacios amplios con vitrinas y productos exhibidos.",
+      "features": ["Ambiente amplio y ordenado", "Vitrinas con productos originales", "Atención personalizada"]
+    },
+    "iphones": {
+      "title": "Colección iPhone",
+      "desc": "Modelos de iPhone de distintas generaciones.",
+      "features": ["Equipos originales", "Garantía real", "Varios colores y capacidades"]
+    },
+    "watches": {
+      "title": "Apple Watch",
+      "desc": "Relojes inteligentes para tu día a día.",
+      "features": ["Series, SE y Ultra", "Correas originales", "Compatible con iPhone"]
+    },
+    "ps5": {
+      "title": "PlayStation 5",
+      "desc": "Consolas y accesorios para los amantes de los videojuegos.",
+      "features": ["PS5 Slim de 1 TB", "Juegos en 4K", "Control DualSense"]
+    },
+    "audio": {
+      "title": "Audio y parlantes",
+      "desc": "Audífonos y parlantes de marcas reconocidas.",
+      "features": ["JBL, Sony y Beats", "Bluetooth e inalámbricos", "Opciones para todo presupuesto"]
+    },
+    "baby": {
+      "title": "Casa Berlin Baby Kits",
+      "desc": "Una sección pensada para los más pequeños de la casa.",
+      "features": ["Ropa y outfits para bebés", "Variedad de tallas", "Diseños para los más pequeños"]
+    },
+    "delicias": {
+      "title": "Delicias Berlin",
+      "desc": "Nuestra tienda de helados y batidos.",
+      "features": ["Helados", "Batidos", "Un espacio para disfrutar en familia"]
+    }
+  }
+},
+  "quote": {
+  "title": "Cotizar",
+  "subtitle": "Arma tu lista de productos y envíanos tu consulta por WhatsApp.",
+  "addTitle": "1. Elige tus productos",
+  "product": "Producto",
+  "choose": "Selecciona un producto...",
+  "quantity": "Cantidad",
+  "add": "Agregar a la lista",
+  "listTitle": "2. Tu lista de cotización",
+  "empty": "Aún no agregaste productos.",
+  "unit": "c/u",
+  "subtotal": "Subtotal",
+  "total": "Total estimado",
+  "remove": "Quitar",
+  "clear": "Vaciar lista",
+  "customerTitle": "3. Tus datos",
+  "name": "Nombre completo",
+  "phone": "Teléfono / WhatsApp",
+  "notes": "Comentario (opcional)",
+  "send": "Enviar por WhatsApp",
+  "errProduct": "Selecciona un producto.",
+  "errName": "Ingresa tu nombre (mínimo 3 letras).",
+  "errPhone": "Ingresa un teléfono válido.",
+  "errEmpty": "Agrega al menos un producto a la lista.",
+  "sent": "Se abrió WhatsApp con tu cotización. ¡Gracias!",
+  "note": "Los precios son referenciales y pueden variar."
+},
+  "news": {
+  "title": "Novedades",
+  "subtitle": "Noticias recientes sobre Apple y tecnología, obtenidas en tiempo real desde una API pública.",
+  "loading": "Cargando noticias...",
+  "error": "No se pudieron cargar las noticias. Revisa tu conexión a internet.",
+  "retry": "Reintentar",
+  "read": "Leer noticia",
+  "source": "Fuente: Hacker News (API pública de Algolia). Las noticias se publican en inglés."
+  },
+  "faq": {
+  "title": "Preguntas frecuentes",
+  "subtitle": "Resolvemos tus dudas más comunes.",
+  "items": [
+    {
+      "q": "¿Los productos son originales?",
+      "a": "Sí. Somos una tienda autorizada de Apple y ofrecemos productos originales con garantía real."
+    },
+    {
+      "q": "¿Cuentan con garantía?",
+      "a": "Sí, ofrecemos garantía real. Consulta las condiciones de cada producto en la tienda o por WhatsApp."
+    },
+    {
+      "q": "¿Cómo puedo cotizar un producto?",
+      "a": "Ingresa a la sección Cotizar, arma tu lista de productos, completa tus datos y envíala por WhatsApp."
+    },
+    {
+      "q": "¿Los precios de la página son definitivos?",
+      "a": "No, son referenciales y pueden variar. Confirma el precio final con nuestro equipo."
+    },
+    {
+      "q": "¿Dónde están ubicados?",
+      "a": "Estamos en Calle Fortunato Gumiel s/n, entre Av. América y Av. Antofagasta (ex Viva), Potosí. Puedes ver el mapa en la sección Ubicación."
+    },
+    {
+      "q": "¿Qué más puedo encontrar en Casa Berlin?",
+      "a": "Además de Apple y tecnología, tenemos Casa Berlin Baby Kits y Delicias Berlin, nuestra tienda de helados y batidos."
+    },
+    {
+      "q": "¿Cómo puedo comunicarme con ustedes?",
+      "a": "Por WhatsApp o llamada al 75728111, o desde la sección Contacto."
+    }
+  ]
+},
+  "contact": {
+    "title": "Contacto",
+    "subtitle": "Escríbenos y te responderemos lo antes posible.",
+    "formTitle": "Envíanos un mensaje",
+    "name": "Nombre completo",
+    "phone": "Teléfono / WhatsApp",
+    "message": "Mensaje",
+    "send": "Enviar por WhatsApp",
+    "errName": "Ingresa tu nombre (mínimo 3 letras).",
+    "errPhone": "Ingresa un teléfono válido.",
+    "errMessage": "Escribe un mensaje de al menos 10 caracteres.",
+    "sent": "Se abrió WhatsApp con tu mensaje. ¡Gracias!",
+    "follow": "Síguenos en redes sociales"
+  },
+  "notFound": {
+    "title": "Página no encontrada",
+    "text": "La página que buscas no existe o fue movida.",
+    "back": "Volver al inicio"
+  },
+  "footer": { "rights": "Todos los derechos reservados", "author": "Autor" }
+}

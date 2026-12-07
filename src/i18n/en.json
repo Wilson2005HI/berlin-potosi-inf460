@@ -1,0 +1,246 @@
+{
+  "topbar": {
+    "fontSize": "Font size:",
+    "theme": "Color scheme:",
+    "language": "Language:"
+  },
+  "fonts": {
+    "pequeno": "Small",
+    "medio": "Medium",
+    "normal": "Normal",
+    "grande": "Large",
+    "extragrande": "Extra large"
+  },
+  "themes": { "titanio": "Titanium", "oceano": "Ocean", "noche": "Night" },
+  "nav": {
+    "home": "Home",
+    "catalog": "Catalog",
+    "gallery": "Gallery",
+    "about": "About",
+    "location": "Location",
+    "quote": "Quote",
+    "news": "News",
+    "faq": "FAQ",
+    "contact": "Contact"
+  },
+  "home": {
+    "tag": "BERLIN STORE",
+    "title": "Original technology, real warranty",
+    "subtitle": "Authorized Apple store: iPhone, iPad, Mac, Apple Watch and all kinds of technology.",
+    "cta": "View catalog",
+    "categoriesTitle": "The best in technology",
+    "categoriesText": "Discover our main categories."
+  },
+  "categories": {
+    "apple": { "title": "Apple ecosystem", "text": "Original iPhone, iPad, Mac, Apple Watch and accessories." },
+    "tech": { "title": "Technology", "text": "Everything you need in tech for your daily life: consoles, speakers, headphones and more." }
+  },
+  "branches": {
+    "title": "Our location",
+    "phone": "Phone",
+    "whatsapp": "Message us on WhatsApp",
+    "directions": "Get directions"
+  },
+  "location": {
+    "title": "Location",
+    "subtitle": "Visit us at Casa Berlin, Potosí."
+  },
+  "about": {
+    "title": "About us",
+    "p1": "Berlin Store is an authorized Apple store: original products and real warranty.",
+    "p2": "With the opening of Casa Berlin, you now have a large space with the full Apple ecosystem and technology. You will also find Casa Berlin Baby Kits and Delicias Berlin, our ice cream and milkshake shop."
+  },
+  "catalog": {
+    "title": "Catalog",
+    "subtitle": "Original products with real warranty.",
+    "search": "Search product...",
+    "all": "All",
+    "sortBy": "Sort by:",
+    "sortDefault": "Featured",
+    "sortAsc": "Price: low to high",
+    "sortDesc": "Price: high to low",
+    "noResults": "No products found.",
+    "results": "products",
+    "specs": "Features",
+    "ask": "Ask on WhatsApp",
+    "more": "Show more"
+  },
+  "banner": {
+    "s1": {
+      "title": "Apple ecosystem",
+      "text": "Original iPhone, iPad, Mac, Apple Watch and accessories.",
+      "cta": "View catalog"
+    },
+    "s2": {
+      "title": "Technology for your daily life",
+      "text": "PlayStation 5, JBL, Sony and Beats speakers and headphones, and more.",
+      "cta": "View catalog"
+    },
+    "s3": {
+      "title": "Casa Berlin",
+      "text": "Authorized Apple store: original products and real warranty.",
+      "cta": "Visit us"
+    },
+    "prev": "Previous",
+    "next": "Next"
+  },
+  "groups": {
+    "iphone": "iPhone",
+    "ipad": "iPad",
+    "mac": "Mac",
+    "airpods": "AirPods and EarPods",
+    "watch": "Apple Watch",
+    "accesorios": "Accessories",
+    "hogar": "HomePod",
+    "audifonos": "Headphones",
+    "parlantes": "Speakers",
+    "consolas": "Consoles"
+  },
+  "gallery": {
+  "title": "Gallery",
+  "subtitle": "Get to know our store and our products.",
+  "all": "All",
+  "features": "Features",
+  "close": "Close",
+  "prev": "Previous",
+  "next": "Next",
+  "categories": {
+    "store": "Store",
+    "apple": "Apple",
+    "tech": "Technology",
+    "casa": "Casa Berlin"
+  },
+  "items": {
+    "facade": {
+      "title": "Casa Berlin storefront",
+      "desc": "Our store with a lighted sign, easy to spot from the street.",
+      "features": ["Authorized Apple store", "Lighted sign", "Technology, home and baby kids"]
+    },
+    "interior": {
+      "title": "Store interior",
+      "desc": "Spacious areas with display cases and exhibited products.",
+      "features": ["Spacious and tidy space", "Display cases with original products", "Personalized service"]
+    },
+    "iphones": {
+      "title": "iPhone collection",
+      "desc": "iPhone models from different generations.",
+      "features": ["Original devices", "Real warranty", "Several colors and capacities"]
+    },
+    "watches": {
+      "title": "Apple Watch",
+      "desc": "Smartwatches for your daily life.",
+      "features": ["Series, SE and Ultra", "Original bands", "Works with iPhone"]
+    },
+    "ps5": {
+      "title": "PlayStation 5",
+      "desc": "Consoles and accessories for video game lovers.",
+      "features": ["PS5 Slim 1 TB", "4K gaming", "DualSense controller"]
+    },
+    "audio": {
+      "title": "Audio and speakers",
+      "desc": "Headphones and speakers from well-known brands.",
+      "features": ["JBL, Sony and Beats", "Bluetooth and wireless", "Options for every budget"]
+    },
+    "baby": {
+      "title": "Casa Berlin Baby Kits",
+      "desc": "A section designed for the little ones at home.",
+      "features": ["Baby clothes and outfits", "Wide range of sizes", "Designs for the little ones"]
+    },
+    "delicias": {
+      "title": "Delicias Berlin",
+      "desc": "Our ice cream and milkshake shop.",
+      "features": ["Ice cream", "Milkshakes", "A place to enjoy with the family"]
+    }
+  }
+},
+  "quote": {
+  "title": "Get a quote",
+  "subtitle": "Build your product list and send us your inquiry on WhatsApp.",
+  "addTitle": "1. Choose your products",
+  "product": "Product",
+  "choose": "Select a product...",
+  "quantity": "Quantity",
+  "add": "Add to list",
+  "listTitle": "2. Your quote list",
+  "empty": "You haven't added any products yet.",
+  "unit": "each",
+  "subtotal": "Subtotal",
+  "total": "Estimated total",
+  "remove": "Remove",
+  "clear": "Clear list",
+  "customerTitle": "3. Your details",
+  "name": "Full name",
+  "phone": "Phone / WhatsApp",
+  "notes": "Comment (optional)",
+  "send": "Send via WhatsApp",
+  "errProduct": "Select a product.",
+  "errName": "Enter your name (at least 3 letters).",
+  "errPhone": "Enter a valid phone number.",
+  "errEmpty": "Add at least one product to the list.",
+  "sent": "WhatsApp opened with your quote. Thank you!",
+  "note": "Prices are approximate and may vary."
+},
+  "news": {
+  "title": "News",
+  "subtitle": "Recent news about Apple and technology, fetched live from a public API.",
+  "loading": "Loading news...",
+  "error": "Could not load the news. Check your internet connection.",
+  "retry": "Retry",
+  "read": "Read story",
+  "source": "Source: Hacker News (Algolia public API). Stories are published in English."
+  },
+  "faq": {
+  "title": "Frequently asked questions",
+  "subtitle": "We answer your most common questions.",
+  "items": [
+    {
+      "q": "Are the products original?",
+      "a": "Yes. We are an authorized Apple store and offer original products with real warranty."
+    },
+    {
+      "q": "Do you offer a warranty?",
+      "a": "Yes, we offer a real warranty. Ask about each product's conditions in the store or on WhatsApp."
+    },
+    {
+      "q": "How can I get a quote?",
+      "a": "Go to the Quote section, build your product list, fill in your details and send it via WhatsApp."
+    },
+    {
+      "q": "Are the prices on the website final?",
+      "a": "No, they are approximate and may vary. Confirm the final price with our team."
+    },
+    {
+      "q": "Where are you located?",
+      "a": "We are at Calle Fortunato Gumiel s/n, between Av. América and Av. Antofagasta (ex Viva), Potosí. You can see the map in the Location section."
+    },
+    {
+      "q": "What else can I find at Casa Berlin?",
+      "a": "Besides Apple and technology, we have Casa Berlin Baby Kits and Delicias Berlin, our ice cream and milkshake shop."
+    },
+    {
+      "q": "How can I contact you?",
+      "a": "By WhatsApp or phone at 75728111, or from the Contact section."
+    }
+  ]
+},
+  "contact": {
+    "title": "Contact",
+    "subtitle": "Write to us and we will reply as soon as possible.",
+    "formTitle": "Send us a message",
+    "name": "Full name",
+    "phone": "Phone / WhatsApp",
+    "message": "Message",
+    "send": "Send via WhatsApp",
+    "errName": "Enter your name (at least 3 letters).",
+    "errPhone": "Enter a valid phone number.",
+    "errMessage": "Write a message of at least 10 characters.",
+    "sent": "WhatsApp opened with your message. Thank you!",
+    "follow": "Follow us on social media"
+},
+  "notFound": {
+    "title": "Página no encontrada",
+    "text": "La página que buscas no existe o fue movida.",
+    "back": "Volver al inicio"
+},
+  "footer": { "rights": "All rights reserved", "author": "Author" }
+}
