@@ -6,7 +6,7 @@ en Potosí, Bolivia: productos originales y garantía real.
 Proyecto de la asignatura **INF460 Desarrollo Web Front-End G1_2/2026**.
 
 **Autor:** Wilson Huallpa Ibarra
-**Demo:** [enlace de la página publicada, si la publicas]
+**Demo:** [https://berlin-potosi-inf460.vercel.app]
 
 ## Tecnologías
 
